@@ -180,15 +180,13 @@ function App() {
 
       <main className="main">
         <section className="hero">
-          <h1>Transform <span>anything.</span></h1>
-          <p>A universal file converter. No accounts, no uploads, no unnecessary complexity.</p>
+          <h1>Convert</span></h1>
+          <p>Files are converted locally.</p>
         </section>
 
         <section className="workspace">
           <div className="section-heading">
             <div>
-              <h2>Image converter</h2>
-              <p>Convert your images between webp, jpg, and png.</p>
             </div>
             <div className="format-badge"><ImageIcon size={14} /> IMAGE</div>
           </div>
