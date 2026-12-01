@@ -169,20 +169,18 @@ function App() {
         <a href="#" className="brand">
           <div className="brand-icon"><Atom size={23} /></div>
           <div>
-            <div className="brand-name">hydrogen<span>.</span></div>
-            <div className="brand-sub">BY ATOMIC</div>
+            <div className="brand-name">Atomic Hydrogen<span>.</span></div>
           </div>
         </a>
 
         <div className="header-right">
-          <span className="privacy"><ShieldCheck size={15} /> Files stay on your device</span>
-          <span className="version">v1.0</span>
+          <span className="privacy"><ShieldCheck size={15} />Files stay on your device</span>
+          <span className="version">v1.1</span>
         </div>
       </header>
 
       <main className="main">
         <section className="hero">
-          <div className="eyebrow"><Zap size={13} /> SIMPLE. FAST. PRIVATE.</div>
           <h1>Transform <span>anything.</span></h1>
           <p>A universal file converter. No accounts, no uploads, no unnecessary complexity.</p>
         </section>
@@ -191,7 +189,7 @@ function App() {
           <div className="section-heading">
             <div>
               <h2>Image converter</h2>
-              <p>Convert your images between popular formats.</p>
+              <p>Convert your images between webp, jpg, and png.</p>
             </div>
             <div className="format-badge"><ImageIcon size={14} /> IMAGE</div>
           </div>
@@ -219,7 +217,7 @@ function App() {
               }}
             />
             <div className="upload-icon"><UploadCloud size={27} /></div>
-            <h3>Drop your images here</h3>
+            <h3>Upload images</h3>
             <p>or <button className="browse" onClick={e => {
               e.stopPropagation();
               inputRef.current?.click();
