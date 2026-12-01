@@ -169,12 +169,11 @@ function App() {
         <a href="#" className="brand">
           <div className="brand-icon"><Atom size={23} /></div>
           <div>
-            <div className="brand-name">Atomic Hydrogen<span>.</span></div>
+            <div className="brand-name">Atomic Hydrogen</div>
           </div>
         </a>
 
         <div className="header-right">
-          <span className="privacy"><ShieldCheck size={15} />Files stay on your device</span>
           <span className="version">v1.1</span>
         </div>
       </header>
